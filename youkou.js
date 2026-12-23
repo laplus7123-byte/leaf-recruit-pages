@@ -1,6 +1,6 @@
 // 本番公開前に設定する値。LIFF_ID は LINE Developers で発行したもの、ENTRY_URL は求人ごとの応募フォーム。
 const SETTINGS = {
-  LIFF_ID: "",
+  LIFF_ID: "2013314058-icBwd8Zw",
   ENTRY_URL: {
     shokucho: "https://liff.line.me/2013314058-hP8crUkJ?unique_key=CtH4L4&ts=1797844035",
     kouho: "https://liff.line.me/2013314058-hP8crUkJ?unique_key=CtH4L4&ts=1797844035",
